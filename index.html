@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101625" />
+  <meta name="description" content="A SIMS 251 multiplayer game development portfolio featuring Cubethon, Battle Royale, and Le Chapeau." />
+  <title>SIMS 251 | Multiplayer Game Portfolio</title>
+  <style>
+    :root{--bg:#0d1321;--panel:#151e31;--panel2:#1c2940;--ink:#f6f7fb;--muted:#aab8cb;--accent:#ff644f;--cyan:#5de2d1;--line:rgba(225,237,255,.12);--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}.wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(13,19,33,.91);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}.logo{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.08em;font-size:.85rem}.logo-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--accent);font-size:22px}.nav-links{display:flex;align-items:center;gap:24px;font-size:.87rem;color:var(--muted)}.nav-links a:hover{color:#fff}
+    .hero{padding:95px 0 77px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(255,100,79,.16),transparent 68%);top:-320px;right:-170px;pointer-events:none}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:.73rem;font-weight:750;color:var(--cyan)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.9rem,7vw,5.6rem);line-height:1.06;max-width:830px;letter-spacing:-.055em;margin:22px 0 25px}.hero h1 span{color:var(--accent)}.intro{font-size:1.09rem;color:var(--muted);max-width:710px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;min-height:47px;border:1px solid var(--line);border-radius:12px;font-weight:730;font-size:.88rem;transition:.15s;background:#202b40}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}.btn-main{background:var(--accent);border-color:var(--accent);color:#140d11}.btn-main:hover{filter:brightness(1.08);border-color:var(--accent)}.btn-outline{background:transparent}.stats{display:flex;flex-wrap:wrap;gap:38px;margin-top:58px}.stat strong{display:block;font-size:1.65rem;line-height:1.2}.stat span{font-size:.82rem;color:var(--muted)}
+    .section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:30px}.section-head h2{font-size:clamp(1.85rem,4vw,2.6rem);letter-spacing:-.04em;margin:7px 0}.section-head p{color:var(--muted);max-width:470px;margin:0}.projects{display:grid;gap:28px}.project{display:grid;grid-template-columns:42% 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}.art{min-height:390px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:28px}.art:before{content:"";position:absolute;inset:0;opacity:.9}.art-cube{background:linear-gradient(145deg,#14395e,#1b79a5)}.art-cube:before{background:repeating-linear-gradient(110deg,transparent 0 31px,rgba(5,29,64,.16) 32px 38px)}.art-royale{background:linear-gradient(145deg,#293e36,#527250)}.art-royale:before{background:radial-gradient(circle at 45% 65%,rgba(246,195,86,.3),transparent 46%),repeating-linear-gradient(0deg,transparent 0 48px,rgba(10,30,20,.1) 49px 50px)}.art-hat{background:linear-gradient(145deg,#253256,#55508d)}.art-hat:before{background:radial-gradient(circle at 70% 30%,rgba(255,120,104,.3),transparent 54%)}.art-number{position:relative;z-index:1;font-size:.8rem;font-weight:800;letter-spacing:.18em;opacity:.9}.art-graphic{position:relative;align-self:center;display:flex;align-items:center;justify-content:center;width:215px;height:190px;filter:drop-shadow(16px 20px 10px rgba(0,0,0,.25))}.cube{width:104px;height:104px;transform:rotate(-14deg) skewY(4deg);background:#ffd148;border:12px solid #ffb439;box-shadow:18px 17px 0 #d17c27}.royale-symbol{font-size:165px;line-height:1;transform:rotate(-14deg)}.hat-symbol{font-size:160px;line-height:1}.art-footer{position:relative;z-index:1;font-weight:800;letter-spacing:.16em;font-size:.73rem}.body{padding:35px 38px}.tag{display:inline-block;border:1px solid rgba(93,226,209,.35);border-radius:100px;padding:4px 10px;color:var(--cyan);font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;font-weight:800}.body h3{font-size:2rem;letter-spacing:-.045em;margin:14px 0 8px}.body p{color:var(--muted);font-size:.95rem}.body h4{font-size:.85rem;margin:20px 0 6px;color:#fff}.features{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 26px}.features span{background:var(--panel2);border:1px solid var(--line);border-radius:8px;font-size:.76rem;padding:4px 9px;color:#cbd6e7}.links{display:flex;flex-wrap:wrap;gap:9px}.links .btn{font-size:.79rem;min-height:42px;padding:9px 12px}.link-missing{opacity:.65;border-style:dashed}.link-missing:after{content:" (add link)";font-weight:500}.note{font-size:.76rem!important;margin-top:12px;color:#d5b5a9!important}
+    .learning{border:1px solid var(--line);background:linear-gradient(110deg,#1c2a42,#182238);border-radius:var(--radius);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:28px}.learning h3{font-size:1.45rem;line-height:1.3;letter-spacing:-.025em}.learning p{color:var(--muted);margin:0}.learning ul{padding-left:21px;margin:0;color:#d4dfec}.learning li+li{margin-top:7px}footer{border-top:1px solid var(--line);padding:27px 0 43px;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:15px}.small{font-size:.76rem}
+    @media(max-width:800px){.hero{padding:70px 0 53px}.project{grid-template-columns:1fr}.art{min-height:260px}.art-graphic{height:140px}.body{padding:27px}.learning{grid-template-columns:1fr}.nav-links{gap:13px}.stats{margin-top:36px;gap:22px}}
+    @media(max-width:450px){.wrap{width:min(100% - 26px,1120px)}.nav{height:65px}.nav-links{font-size:.74rem}.logo{font-size:.75rem}.body h3{font-size:1.7rem}.art-graphic{width:150px}.stat strong{font-size:1.3rem}footer{display:block}}
+  </style>
+</head>
+<body>
+<!-- ============================================================
+     EDIT ONLY THE NINE LINKS BELOW. Replace each empty pair of
+     quotes "" with the real URL, e.g. "https://example.com".
+     Save, commit, and push this index.html to GitHub Pages.
+     ============================================================ -->
+<script>
+  const PROJECT_LINKS = {
+    cubethon: {
+      tutorial: "https://jackonius.itch.io/cubethon",
+      play: "https://chasej686.github.io/CubeThon-Multiplayer-Complete/",
+      github: "https://github.com/ChaseJ686/CubeThon-Multiplayer-Complete"
+    },
+    battleRoyale: {
+      tutorial: "https://erau.instructure.com/courses/206458/assignments/4288607?module_item_id=13019978",
+      play: "https://chasej686.github.io/CJBattleRoyale/",
+      github: "https://github.com/ChaseJ686/CJBattleRoyale"
+    },
+    leChapeau: {
+      tutorial: "https://erau.instructure.com/courses/206458/assignments/4288602?module_item_id=13019971",
+      play: "https://chasej686.github.io/HatHeist/",
+      github: "https://github.com/ChaseJ686/HatHeist"
+    }
+  };
+</script>
+<header><div class="wrap nav"><a class="logo" href="#top"><span class="logo-mark">◆</span> SIMS 251 <span style="color:var(--muted);font-weight:500">/ Portfolio</span></a><nav class="nav-links" aria-label="Main navigation"><a href="#projects">Projects</a><a href="#skills">What I learned</a></nav></div></header>
+<main id="top">
+  <section class="hero"><div class="wrap"><div class="eyebrow">Game development · Course showcase</div><h1>Three games.<br><span>One multiplayer journey.</span></h1><p class="intro">A collection of my SIMS 251 projects built in Unity. These assignments helped me explore multiplayer game systems, networking, player interaction, and publishing playable projects for the web.</p><div class="hero-actions"><a class="btn btn-main" href="#projects">Explore the projects ↓</a><a class="btn btn-outline" href="#skills">Course takeaways →</a></div><div class="stats"><div class="stat"><strong>03</strong><span>Featured assignments</span></div><div class="stat"><strong>Unity</strong><span>Development engine</span></div><div class="stat"><strong>Photon</strong><span>Multiplayer networking</span></div><div class="stat"><strong>WebGL</strong><span>Browser-playable builds</span></div></div></div></section>
+  <section class="section" id="projects"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Course projects</h2></div><p>Each project includes an overview, tutorial reference, playable build, and GitHub repository with source scripts.</p></div><div class="projects">
+    <article class="project" id="cubethon"><div class="art art-cube"><div class="art-number">PROJECT / 01</div><div class="art-graphic" aria-hidden="true"><div class="cube"></div></div><div class="art-footer">SIX-LEVEL RACING CHALLENGE</div></div><div class="body"><span class="tag">Multiplayer racing</span><h3>Cubethon</h3><p>For this final project, I expanded a Cubethon-style obstacle course into a six-level multiplayer racing challenge. Players steer a cube, avoid hazards, and try to earn high scores across increasingly challenging courses.</p><h4>Tutorial and modifications</h4><p>The base project introduced player movement, obstacle collisions, and a continuous forward-moving course. I amended it by creating six distinct levels, integrating Photon PUN 2 networking and remote procedure calls (RPCs), and adding PlayFab account registration, authentication, and an online leaderboard. These additions demonstrate networked player synchronization, persistent statistics, and multiplayer game flow.</p><div class="features"><span>Photon PUN 2</span><span>RPCs</span><span>PlayFab login</span><span>Global leaderboard</span><span>6 levels</span></div><div class="links"><a data-project="cubethon" data-type="tutorial" class="btn">↗ Tutorial</a><a data-project="cubethon" data-type="play" class="btn btn-main">▶ Play WebGL</a><a data-project="cubethon" data-type="github" class="btn">⌘ GitHub & scripts</a></div></div></article>
+    <article class="project" id="battle-royale"><div class="art art-royale"><div class="art-number">PROJECT / 02</div><div class="art-graphic royale-symbol" aria-hidden="true">⚔</div><div class="art-footer">NETWORKED COMPETITIVE GAMEPLAY</div></div><div class="body"><span class="tag">Competitive multiplayer</span><h3>Battle Royale</h3><p>This assignment focuses on building multiplayer gameplay in Unity, where individual players can join a shared game experience and interact within the same networked environment.</p><h4>Tutorial and modifications</h4><p>I worked with Photon PUN 2 to configure network connections, player movement, and multiplayer interactions. The project gave me practical experience with PhotonViews, ownership, synchronized gameplay, and testing separate game instances. I adapted the course implementation into my own Battle Royale project and prepared it for a browser-playable WebGL release.</p><div class="features"><span>Photon PUN 2</span><span>PhotonView</span><span>Player movement</span><span>Synchronization</span><span>WebGL</span></div><div class="links"><a data-project="battleRoyale" data-type="tutorial" class="btn">↗ Tutorial</a><a data-project="battleRoyale" data-type="play" class="btn btn-main">▶ Play WebGL</a><a data-project="battleRoyale" data-type="github" class="btn">⌘ GitHub & scripts</a></div></div></article>
+    <article class="project" id="le-chapeau"><div class="art art-hat"><div class="art-number">PROJECT / 03</div><div class="art-graphic hat-symbol" aria-hidden="true">🎩</div><div class="art-footer">ROOMS · RPCS · PLAYER INTERACTION</div></div><div class="body"><span class="tag">Multiplayer party game</span><h3>Le Chapeau — Hat Heist</h3><p>Le Chapeau is a multiplayer game centered on joining a room, controlling a character, and interacting with other players in a shared arena. Its hat-stealing objective gives the networking systems a clear gameplay purpose.</p><h4>Tutorial and modifications</h4><p>The course tutorial covered multiplayer setup and Photon PUN 2 fundamentals. I expanded the implementation with a menu for entering player and room names, creating or joining a Photon room, and starting gameplay. I also worked with RPCs to communicate game events between clients and tested the game with multiple instances to troubleshoot player spawning and network synchronization.</p><div class="features"><span>Photon rooms</span><span>RPCs</span><span>Room creation / join</span><span>Multiplayer UI</span><span>Player spawning</span></div><div class="links"><a data-project="leChapeau" data-type="tutorial" class="btn">↗ Tutorial</a><a data-project="leChapeau" data-type="play" class="btn btn-main">▶ Play WebGL</a><a data-project="leChapeau" data-type="github" class="btn">⌘ GitHub & scripts</a></div></div></article>
+  </div></div></section>
+  <section class="section" id="skills"><div class="wrap"><div class="learning"><div><div class="eyebrow">Reflection</div><h3>What these projects taught me</h3><p>Building and testing these games helped me understand the difference between local gameplay and a multiplayer experience that depends on remote clients, shared rooms, and network messages.</p></div><ul><li><strong>Networking:</strong> Set up Photon connections, rooms, and player instances.</li><li><strong>RPCs:</strong> Send events between clients to coordinate multiplayer actions.</li><li><strong>Persistent data:</strong> Use PlayFab authentication and leaderboards to connect scores to players.</li><li><strong>Deployment:</strong> Build WebGL projects and publish playable games through GitHub Pages.</li></ul></div></div></section>
+</main>
+<footer class="wrap"><div>SIMS 251 · Multiplayer Game Development Portfolio</div><div>Built with Unity, Photon, PlayFab & GitHub Pages</div></footer>
+<script>
+  document.querySelectorAll('a[data-project]').forEach(link => {
+    const project = link.dataset.project;
+    const type = link.dataset.type;
+    const url = PROJECT_LINKS[project] && PROJECT_LINKS[project][type];
+    if (url && /^https?:\/\//i.test(url)) {
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    } else {
+      link.href = '#';
+      link.classList.add('link-missing');
+      link.title = 'Add this URL in the PROJECT_LINKS block near the top of index.html';
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        alert('This link has not been added yet. Open index.html and paste its URL into the PROJECT_LINKS block near the top.');
+      });
+    }
+  });
+</script>
+</body></html>
